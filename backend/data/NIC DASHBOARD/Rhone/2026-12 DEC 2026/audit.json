@@ -1,0 +1,76 @@
+{
+  "brand": "rhone",
+  "label": "Rhone",
+  "decision": "publish",
+  "warnings": [],
+  "old": {
+    "product_count": 1417,
+    "available_count": 1417,
+    "category_counts": {
+      "1/4 zips": 57,
+      "Blazers": 33,
+      "Button ups": 153,
+      "Dresses": 36,
+      "Hoodies & pullovers": 195,
+      "Leggings": 48,
+      "Outerwear": 76,
+      "Pants": 170,
+      "Polos": 87,
+      "Shorts": 152,
+      "Skirts": 65,
+      "Sports Bras": 65,
+      "Sweaters": 32,
+      "Swim": 24,
+      "Tanks": 76,
+      "Tees": 127,
+      "Underwear": 21
+    },
+    "audience_counts": {
+      "men": 634,
+      "women": 785
+    },
+    "missing": {
+      "image": 0,
+      "color": 0,
+      "material": 4,
+      "innovation": 115,
+      "subcategory": 0,
+      "price": 0
+    }
+  },
+  "new": {
+    "product_count": 1613,
+    "available_count": 1613,
+    "category_counts": {
+      "1/4 zips": 90,
+      "Blazers": 40,
+      "Button ups": 121,
+      "Dresses": 39,
+      "Hoodies & pullovers": 294,
+      "Leggings": 68,
+      "Outerwear": 80,
+      "Pants": 182,
+      "Polos": 104,
+      "Shorts": 147,
+      "Skirts": 61,
+      "Sports Bras": 80,
+      "Sweaters": 54,
+      "Swim": 20,
+      "Tanks": 82,
+      "Tees": 129,
+      "Underwear": 22
+    },
+    "audience_counts": {
+      "men": 717,
+      "women": 898
+    },
+    "missing": {
+      "image": 1,
+      "color": 0,
+      "material": 3,
+      "innovation": 114,
+      "subcategory": 0,
+      "price": 0
+    }
+  }
+}

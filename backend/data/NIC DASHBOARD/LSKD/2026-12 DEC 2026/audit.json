@@ -1,0 +1,50 @@
+{
+  "brand": "lskd",
+  "label": "LSKD",
+  "decision": "publish",
+  "warnings": [],
+  "old": {
+    "product_count": 0,
+    "available_count": 0,
+    "category_counts": {},
+    "audience_counts": {},
+    "missing": {
+      "image": 0,
+      "color": 0,
+      "material": 0,
+      "innovation": 0,
+      "subcategory": 0,
+      "price": 0
+    }
+  },
+  "new": {
+    "product_count": 2272,
+    "available_count": 1282,
+    "category_counts": {
+      "Bodysuits": 4,
+      "Hoodies & Sweatshirts": 99,
+      "Leggings": 214,
+      "Outerwear": 39,
+      "Pants": 101,
+      "Shorts": 675,
+      "Sports Bras": 376,
+      "Sweaters": 62,
+      "Tanks": 221,
+      "Tees": 473,
+      "Underwear": 8
+    },
+    "audience_counts": {
+      "kids": 1,
+      "men": 728,
+      "women": 1869
+    },
+    "missing": {
+      "image": 3,
+      "color": 0,
+      "material": 85,
+      "innovation": 682,
+      "subcategory": 0,
+      "price": 0
+    }
+  }
+}

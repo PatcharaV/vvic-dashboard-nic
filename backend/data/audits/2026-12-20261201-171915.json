@@ -1,0 +1,440 @@
+{
+  "created_at": "2026-12-01T17:19:23.411063+00:00",
+  "scrape_period": {
+    "month": "DEC",
+    "month_label": "December",
+    "year": 2026,
+    "label": "DEC 2026"
+  },
+  "status": "published_with_fallback",
+  "published_product_count": 12124,
+  "brand_audits": [
+    {
+      "brand": "strauss",
+      "label": "Strauss",
+      "decision": "fallback",
+      "warnings": [
+        "Product count dropped from 300 to 0 (100.0%).",
+        "Categories disappeared: Hoodies & Sweatshirts, Leggings, Outerwear, Pants, Shirts, Shorts, Thermal Layers"
+      ],
+      "old": {
+        "product_count": 300,
+        "available_count": 295,
+        "category_counts": {
+          "Hoodies & Sweatshirts": 32,
+          "Leggings": 3,
+          "Outerwear": 51,
+          "Pants": 91,
+          "Shirts": 112,
+          "Shorts": 20,
+          "Thermal Layers": 2
+        },
+        "audience_counts": {
+          "kids": 20,
+          "men": 235,
+          "women": 45
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 137,
+          "subcategory": 0,
+          "price": 0
+        }
+      },
+      "new": {
+        "product_count": 0,
+        "available_count": 0,
+        "category_counts": {},
+        "audience_counts": {},
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 0,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "rhone",
+      "label": "Rhone",
+      "decision": "publish",
+      "warnings": [],
+      "old": {
+        "product_count": 1417,
+        "available_count": 1417,
+        "category_counts": {
+          "1/4 zips": 57,
+          "Blazers": 33,
+          "Button ups": 153,
+          "Dresses": 36,
+          "Hoodies & pullovers": 195,
+          "Leggings": 48,
+          "Outerwear": 76,
+          "Pants": 170,
+          "Polos": 87,
+          "Shorts": 152,
+          "Skirts": 65,
+          "Sports Bras": 65,
+          "Sweaters": 32,
+          "Swim": 24,
+          "Tanks": 76,
+          "Tees": 127,
+          "Underwear": 21
+        },
+        "audience_counts": {
+          "men": 634,
+          "women": 785
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 4,
+          "innovation": 115,
+          "subcategory": 0,
+          "price": 0
+        }
+      },
+      "new": {
+        "product_count": 1613,
+        "available_count": 1613,
+        "category_counts": {
+          "1/4 zips": 90,
+          "Blazers": 40,
+          "Button ups": 121,
+          "Dresses": 39,
+          "Hoodies & pullovers": 294,
+          "Leggings": 68,
+          "Outerwear": 80,
+          "Pants": 182,
+          "Polos": 104,
+          "Shorts": 147,
+          "Skirts": 61,
+          "Sports Bras": 80,
+          "Sweaters": 54,
+          "Swim": 20,
+          "Tanks": 82,
+          "Tees": 129,
+          "Underwear": 22
+        },
+        "audience_counts": {
+          "men": 717,
+          "women": 898
+        },
+        "missing": {
+          "image": 1,
+          "color": 0,
+          "material": 3,
+          "innovation": 114,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "arcteryx",
+      "label": "Arc'teryx",
+      "decision": "publish",
+      "warnings": [],
+      "old": {
+        "product_count": 394,
+        "available_count": 394,
+        "category_counts": {
+          "Base Layer": 19,
+          "Dresses and Skirts": 4,
+          "Fleece": 46,
+          "Insulated Jackets": 93,
+          "Pants": 68,
+          "Shell Jackets": 90,
+          "Shirts and Tops": 74,
+          "Shorts": 15,
+          "Vests": 7
+        },
+        "audience_counts": {
+          "men": 213,
+          "women": 187
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 207,
+          "subcategory": 0,
+          "price": 0
+        }
+      },
+      "new": {
+        "product_count": 417,
+        "available_count": 417,
+        "category_counts": {
+          "Base Layer": 22,
+          "Dresses and Skirts": 4,
+          "Fleece": 47,
+          "Insulated Jackets": 91,
+          "Pants": 78,
+          "Shell Jackets": 106,
+          "Shirts and Tops": 74,
+          "Shorts": 11,
+          "Vests": 7
+        },
+        "audience_counts": {
+          "men": 228,
+          "women": 195
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 228,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "lululemon",
+      "label": "lululemon",
+      "decision": "fallback",
+      "warnings": [
+        "Scrape error: Client error '403 Forbidden' for url 'https://shop.lululemon.com/sitemap/Product_Sitemap_en_US.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "Categories disappeared: Athletic Shorts, Button Down Shirts, Capris, Coats & Jackets, Dresses, Hoodies, Hoodies & Sweatshirts, Jackets, Joggers, Leggings, Liner Shorts, Long Sleeve Shirts"
+      ],
+      "old": {
+        "product_count": 1803,
+        "available_count": 1790,
+        "category_counts": {
+          "Athletic Shorts": 9,
+          "Button Down Shirts": 14,
+          "Capris": 23,
+          "Coats & Jackets": 11,
+          "Dresses": 60,
+          "Hoodies": 200,
+          "Hoodies & Sweatshirts": 9,
+          "Jackets": 51,
+          "Joggers": 138,
+          "Leggings": 122,
+          "Liner Shorts": 11,
+          "Long Sleeve Shirts": 139,
+          "Pants": 82,
+          "Polo Shirts": 39,
+          "Quarter Zips": 52,
+          "Short Sleeve Shirts": 172,
+          "Shorts": 186,
+          "Sports Bras": 92,
+          "Sweaters": 12,
+          "Sweatpants": 26,
+          "Sweatshirts": 8,
+          "Swim Trunks": 7,
+          "T-Shirts": 19,
+          "Tank Tops": 130,
+          "Trousers": 112,
+          "Underwear": 68,
+          "Vests": 11
+        },
+        "audience_counts": {
+          "men": 672,
+          "women": 1131
+        },
+        "missing": {
+          "image": 1753,
+          "color": 1753,
+          "material": 1783,
+          "innovation": 1599,
+          "subcategory": 0,
+          "price": 1803
+        }
+      },
+      "new": {
+        "product_count": 0,
+        "available_count": 0,
+        "category_counts": {},
+        "audience_counts": {},
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 0,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "tommybahama",
+      "label": "Tommy Bahama",
+      "decision": "fallback",
+      "warnings": [
+        "Scrape error: Tommy Bahama scrape exceeded 780 seconds",
+        "Categories disappeared: Dresses, Hoodies & Sweatshirts, Jeans, Outerwear, Pants, Polos, Shirts, Shorts, Skirts, Sweaters, Swim, Tanks"
+      ],
+      "old": {
+        "product_count": 3871,
+        "available_count": 3871,
+        "category_counts": {
+          "Dresses": 202,
+          "Hoodies & Sweatshirts": 856,
+          "Jeans": 33,
+          "Outerwear": 63,
+          "Pants": 121,
+          "Polos": 699,
+          "Shirts": 1478,
+          "Shorts": 237,
+          "Skirts": 29,
+          "Sweaters": 37,
+          "Swim": 93,
+          "Tanks": 23
+        },
+        "audience_counts": {
+          "men": 2799,
+          "unisex": 1,
+          "women": 1071
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 1,
+          "innovation": 1140,
+          "subcategory": 0,
+          "price": 3871
+        }
+      },
+      "new": {
+        "product_count": 0,
+        "available_count": 0,
+        "category_counts": {},
+        "audience_counts": {},
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 0,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "travismathew",
+      "label": "TravisMathew",
+      "decision": "publish",
+      "warnings": [],
+      "old": {
+        "product_count": 1771,
+        "available_count": 1355,
+        "category_counts": {
+          "Button-Ups": 107,
+          "Dresses": 41,
+          "Hoodies & Pullovers": 128,
+          "Joggers": 8,
+          "Leggings": 5,
+          "Outerwear": 93,
+          "Pants": 55,
+          "Polos": 538,
+          "Quarter Zips": 159,
+          "Shorts": 83,
+          "Skorts & Skirts": 27,
+          "Tanks": 34,
+          "Tees": 493
+        },
+        "audience_counts": {
+          "kids": 71,
+          "men": 1638,
+          "women": 62
+        },
+        "missing": {
+          "image": 7,
+          "color": 0,
+          "material": 875,
+          "innovation": 950,
+          "subcategory": 0,
+          "price": 0
+        }
+      },
+      "new": {
+        "product_count": 1848,
+        "available_count": 1474,
+        "category_counts": {
+          "Button-Ups": 79,
+          "Dresses": 44,
+          "Hoodies & Pullovers": 117,
+          "Joggers": 6,
+          "Leggings": 6,
+          "Outerwear": 102,
+          "Pants": 61,
+          "Polos": 576,
+          "Quarter Zips": 166,
+          "Shorts": 75,
+          "Skorts & Skirts": 29,
+          "Tanks": 35,
+          "Tees": 552
+        },
+        "audience_counts": {
+          "kids": 88,
+          "men": 1693,
+          "women": 67
+        },
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 874,
+          "innovation": 988,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    },
+    {
+      "brand": "lskd",
+      "label": "LSKD",
+      "decision": "publish",
+      "warnings": [],
+      "old": {
+        "product_count": 0,
+        "available_count": 0,
+        "category_counts": {},
+        "audience_counts": {},
+        "missing": {
+          "image": 0,
+          "color": 0,
+          "material": 0,
+          "innovation": 0,
+          "subcategory": 0,
+          "price": 0
+        }
+      },
+      "new": {
+        "product_count": 2272,
+        "available_count": 1282,
+        "category_counts": {
+          "Bodysuits": 4,
+          "Hoodies & Sweatshirts": 99,
+          "Leggings": 214,
+          "Outerwear": 39,
+          "Pants": 101,
+          "Shorts": 675,
+          "Sports Bras": 376,
+          "Sweaters": 62,
+          "Tanks": 221,
+          "Tees": 473,
+          "Underwear": 8
+        },
+        "audience_counts": {
+          "kids": 1,
+          "men": 728,
+          "women": 1869
+        },
+        "missing": {
+          "image": 3,
+          "color": 0,
+          "material": 85,
+          "innovation": 682,
+          "subcategory": 0,
+          "price": 0
+        }
+      }
+    }
+  ]
+}
