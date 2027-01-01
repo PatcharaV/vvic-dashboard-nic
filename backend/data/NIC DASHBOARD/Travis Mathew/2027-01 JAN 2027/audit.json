@@ -1,0 +1,70 @@
+{
+  "brand": "travismathew",
+  "label": "TravisMathew",
+  "decision": "publish",
+  "warnings": [],
+  "old": {
+    "product_count": 1848,
+    "available_count": 1474,
+    "category_counts": {
+      "Button-Ups": 79,
+      "Dresses": 44,
+      "Hoodies & Pullovers": 117,
+      "Joggers": 6,
+      "Leggings": 6,
+      "Outerwear": 102,
+      "Pants": 61,
+      "Polos": 576,
+      "Quarter Zips": 166,
+      "Shorts": 75,
+      "Skorts & Skirts": 29,
+      "Tanks": 35,
+      "Tees": 552
+    },
+    "audience_counts": {
+      "kids": 88,
+      "men": 1693,
+      "women": 67
+    },
+    "missing": {
+      "image": 0,
+      "color": 0,
+      "material": 874,
+      "innovation": 988,
+      "subcategory": 0,
+      "price": 0
+    }
+  },
+  "new": {
+    "product_count": 1812,
+    "available_count": 1529,
+    "category_counts": {
+      "Button-Ups": 75,
+      "Dresses": 47,
+      "Hoodies & Pullovers": 119,
+      "Joggers": 8,
+      "Leggings": 7,
+      "Outerwear": 110,
+      "Pants": 65,
+      "Polos": 551,
+      "Quarter Zips": 164,
+      "Shorts": 80,
+      "Skorts & Skirts": 33,
+      "Tanks": 37,
+      "Tees": 516
+    },
+    "audience_counts": {
+      "kids": 83,
+      "men": 1654,
+      "women": 75
+    },
+    "missing": {
+      "image": 0,
+      "color": 0,
+      "material": 820,
+      "innovation": 933,
+      "subcategory": 0,
+      "price": 0
+    }
+  }
+}
